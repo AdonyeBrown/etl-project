@@ -36,7 +36,7 @@ creating duplicate rows.
 ## Tests
 
 ```powershell
-python -m unittest discover -s tests -v
+python -m pytest
 ```
 
 ## Automation
